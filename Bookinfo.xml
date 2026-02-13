@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Bookinfo-Sajana SYSTEM "Bookinfo.dtd">
+<Bookinfo-Sajana xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/sajana/OneDrive/Desktop/XML/Bookinfo.xsd">
+<Title>Seto Baag</Title>
+<Author>Unknown</Author>
+<ISBN_no>2424</ISBN_no>
+<Publisher_name>KEC Publication</Publisher_name>
+<Edition>60</Edition>
+<Price>1200</Price>
+</Bookinfo-Sajana>

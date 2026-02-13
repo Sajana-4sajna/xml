@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE phoneNumbers SYSTEM "phone.dtd">
+<phoneNumbers>
+<title>List of Phone</title>
+<entries>
+<entry>
+<name>
+<first>Rahul</first>
+<middle>Kumar</middle>
+<last>Lamsal</last>
+</name>
+<phone>998989</phone>
+<city>Kathmandu</city>
+</entry>
+<entry>
+<name>
+<first>Rabi</first>
+<last>Thapa</last>
+</name>
+<phone>9987777</phone>
+<city>Bhaktapur</city>
+</entry>
+</entries>
+</phoneNumbers>

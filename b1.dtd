@@ -1,0 +1,3 @@
+<!ELEMENT b1_Sajana (title)>
+<!ELEMENT title(#PCDATA)>
+<!ATTLIST title post (Mrs|Mr|Ms) "Ms">

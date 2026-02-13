@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<b1_Sajana xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/sajana/OneDrive/Desktop/XML/b1.xsd">
+<bk isbn="4354324">
+<title>XML</title>
+<author title="Ms" phone="980808" email="pari@gmail.com">
+<f_name>Parijat</f_name>
+<m_name>Kumari</m_name>
+<l_name>Kharel</l_name>
+</author>
+<author title="Mr" phone="98080" email="ari@gmail.com">
+<f_name>Arjun</f_name>
+<m_name>Bd.</m_name>
+<l_name>Ghale</l_name>
+</author>
+<author title="Ms" phone="986568" email="rita@gmail.com">
+<f_name>Rita</f_name>
+<m_name>Kumari</m_name>
+<l_name>Khatri</l_name>
+</author>
+<pageno>2354</pageno>
+<price curren="USD">122.99</price>
+</bk>
+</b1_Sajana>

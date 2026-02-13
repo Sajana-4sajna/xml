@@ -1,0 +1,5 @@
+<!ELEMENT address (city,state,country,code)>
+<!ELEMENT city (#PCDATA)>
+<!ELEMENT state (#PCDATA)>
+<!ELEMENT country (#PCDATA)>
+<!ELEMENT code (#PCDATA)>

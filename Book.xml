@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Book SYSTEM "Book.dtd"><-->declaration for dtd file</-->
+<Book xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/sajana/OneDrive/Desktop/XML/Book.xsd"><-->Declaration for schema</-->
+<Author>Yazan</Author>
+<Title>XML Schema</Title>
+<ISBN>1234ABC</ISBN>
+<Publisher_name>Jhamk Kumari Ghimire</Publisher_name>
+<Edition>6th Edition</Edition>
+<Price>505</Price>
+</Book>

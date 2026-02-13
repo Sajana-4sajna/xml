@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE address [
+<!ELEMENT address (city,state,country,code)>
+<!ELEMENT city (#PCDATA)>
+<!ELEMENT state (#PCDATA)>
+<!ELEMENT country (#PCDATA)>
+<!ELEMENT code (#PCDATA)>
+]>
+
+<address>
+<city>Kathmandu</city>
+<state>Bagmati</state>
+<country>Nepal</country>
+<code>F677</code>
+</address>

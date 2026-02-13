@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:element name="b1_Sajana">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="bk" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+
+                            <!-- Title -->
+                            <xs:element name="title" type="xs:string"/>
+
+                            <!-- Author (Multiple Allowed) -->
+                            <xs:element name="author" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="f_name" type="xs:string"/>
+                                        <xs:element name="m_name" type="xs:string"/>
+                                        <xs:element name="l_name" type="xs:string"/>
+                                    </xs:sequence>
+
+                                    <!-- Author Attributes -->
+                                    <xs:attribute name="title" default="Ms">
+                                        <xs:simpleType>
+                                            <xs:restriction base="xs:string">
+                                                <xs:enumeration value="Mr"/>
+                                                <xs:enumeration value="Ms"/>
+                                                <xs:enumeration value="Mrs"/>
+                                            </xs:restriction>
+                                        </xs:simpleType>
+                                    </xs:attribute>
+
+                                    <xs:attribute name="phone" type="xs:string" use="required"/>
+                                    <xs:attribute name="email" type="xs:string" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+
+                            <!-- Page Number -->
+                            <xs:element name="pageno" type="xs:positiveInteger"/>
+
+                            <!-- Price -->
+                            <xs:element name="price">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="price">
+                                            <xs:attribute name="curren" use="required">
+                                                <xs:simpleType>
+                                                    <xs:restriction base="xs:string">
+                                                        <xs:enumeration value="NPR"/>
+                                                        <xs:enumeration value="INR"/>
+                                                        <xs:enumeration value="USD"/>
+                                                    </xs:restriction>
+                                                </xs:simpleType>
+                                            </xs:attribute>
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+
+                        </xs:sequence>
+
+                        <!-- Unique ISBN Attribute -->
+                        <xs:attribute name="isbn" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+
+            <!-- ISBN must be unique -->
+           
+
+        </xs:complexType>
+    
+
+    <!-- Price Limit -->
+    <xs:simpleType name="PriceType">
+        <xs:restriction base="xs:decimal">
+            <xs:maxInclusive value="600"/>
+        </xs:restriction>
+    </xs:simpleType>
+    </xs:element>
+</xs:schema>

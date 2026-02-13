@@ -1,0 +1,7 @@
+<!ELEMENT Bookinfo-Sajana (Title,Author,ISBN_no,Publisher_name,Edition,Price)>
+<!ELEMENT Title (#PCDATA)>
+<!ELEMENT Author (#PCDATA)>
+<!ELEMENT ISBN_no (#PCDATA)>
+<!ELEMENT Publisher_name (#PCDATA)>
+<!ELEMENT Edition (#PCDATA)>
+<!ELEMENT Price (#PCDATA)>
