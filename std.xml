@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<students xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+  xsi:noNamespaceSchemaLocation="file:/C:/Users/sajana/OneDrive/Desktop/XML/std.xsd">
+    <student rollno="101">
+        <name>
+            <firstname>Sajana</firstname>
+            <middlename></middlename>
+            <lastname>Magar</lastname>
+        </name>
+        <email>sajana@gmail.com</email>
+        <phone>9800000000</phone>
+        <address type="permanent">Kathmandu, Nepal</address>
+        <dob type="AD">2000-01-02</dob>
+    </student>
+</students>

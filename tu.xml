@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<tu xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="file:/C:/Users/sajana/OneDrive/Desktop/XML/tu.xsd">
+  <employee>
+    <post>manager</post>
+    <salary>45000</salary>
+    <gender>female</gender>
+    <userName>Sajanathapa</userName>
+    <password>sa_Jana@</password>
+  </employee>
+</tu>

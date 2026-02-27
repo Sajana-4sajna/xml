@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<hospital xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="file:/C:/Users/sajana/OneDrive/Desktop/XML/hospital.xsd">
+    <patient>
+        <name>
+            <first>John</first>
+            <middle>Quincy</middle>
+            <last>Doe</last>
+        </name>
+        <patientNumber>12345</patientNumber>
+        <doctorName>Dr. Smith</doctorName>
+        <disease>Hypertension</disease>
+        <disease>Type 2 Diabetes</disease>
+        <consultationCharge>1500</consultationCharge>
+        <labTests>
+            <test>Blood Sugar Level</test>
+            <test>ECG</test>
+            <test>Lipid Profile</test>
+        </labTests>
+    </patient>
+</hospital>

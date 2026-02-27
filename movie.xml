@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<movies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/sajana/OneDrive/Desktop/XML/movie.xsd">
+  <Movie id="h2">
+      <title>How to train your Dragon</title>
+      <year>2004</year>
+      <_director name="John Smith">John</_director>
+      <comment lang="en">Animated movie</comment>
+      <new_comment>Frictional movie</new_comment>
+  </Movie>
+  <Movie id="f23">
+      <title>12th fail</title>
+      <year>2024</year>
+      <_director name="Manish Sah">Manish</_director>
+      <comment lang="en">Struggling and motivational movie</comment>
+      <new_comment>Inspiring movie</new_comment>
+  </Movie>
+</movies>

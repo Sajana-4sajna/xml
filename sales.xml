@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<sales xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="file:/C:/Users/sajana/OneDrive/Desktop/XML/sales.xsd">
+    <salesman>
+        <name title="Mr.">
+            <first>Susan</first>
+            <middle>Prasad</middle>
+            <last>Thapa</last>
+        </name>
+        <phone type="personal">9841234567</phone>
+        <area>Kathmandu</area>
+        <records>
+            <record>
+                <product productid="P101">
+                    <sku>SKU-990</sku>
+                    <product_name>Wireless Mouse</product_name>
+                </product>
+                <quantity>10</quantity>
+                <price currency="npr">1500</price>
+                <date type="ad">2026-02-21</date>
+            </record>
+        </records>
+    </salesman>
+</sales>

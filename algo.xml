@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="file:/C:/Users/sajana/OneDrive/Desktop/XML/algo.xsl"?>
+
+<page>
+    <header>Hello Everyone! Welcome to XML to CSS</header>
+
+    <section>
+        <title>Algo</title>
+        <item color="green">Greedy Algo</item>
+        <item color="red">Randomised Algo</item>
+        <item color="blue">Searching Algo</item>
+        <item color="orange">Sorting Algo</item>
+    </section>
+
+    <section>
+        <title>Data Structures</title>
+        <item color="green">Array</item>
+        <item color="red">Stack</item>
+        <item color="blue">Queue</item>
+        <item color="orange">Linked List</item>
+    </section>
+
+    <section>
+        <title>Web Technology</title>
+        <item color="green">HTML</item>
+        <item color="red">CSS</item>
+        <item color="blue">Java Script</item>
+        <item color="orange">PHP</item>
+    </section>
+
+    <section>
+        <title>Languages</title>
+        <item color="green">C / C++</item>
+        <item color="red">Java</item>
+        <item color="blue">Python</item>
+        <item color="orange">Ruby</item>
+    </section>
+
+    <section>
+        <title>DBMS</title>
+        <item color="green">Basics</item>
+        <item color="red">ER Diagram</item>
+        <item color="blue">Normalization</item>
+        <item color="orange">Transaction Concepts</item>
+    </section>
+</page>
